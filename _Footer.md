@@ -1,0 +1,1 @@
+Generated from [`docs/`](https://github.com/EmergentSoftware/emergent-wiki-docs-demo/tree/main/docs) by [`scripts/github_wiki.py`](https://github.com/EmergentSoftware/emergent-wiki-docs-demo/blob/main/scripts/github_wiki.py). Edit the source in a pull request; changes made here are overwritten.
